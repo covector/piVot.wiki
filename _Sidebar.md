@@ -1,4 +1,5 @@
 ## piVot Game Wiki
+- [Home](https://github.com/covector/piVot/wiki)
 - [Weapons](https://github.com/covector/piVot/wiki/Weapons)
   - [Default](https://github.com/covector/piVot/wiki/Default-Skin)
   - [Double](https://github.com/covector/piVot/wiki/Double-Skin)
