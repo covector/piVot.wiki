@@ -6,3 +6,5 @@
   - [Rocket](https://github.com/covector/piVot/wiki/Rocket-Skin)
 - Enemy
 - Coin
+- Mechanism
+  - AAM
