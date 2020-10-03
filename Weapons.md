@@ -6,7 +6,7 @@ An abstract blueprint of a weapon.<br />
 A - Pivot 1<br />
 B - Pivot 2<br />
 C - Vulnerable Hitbox<br />
-D - Invulnerable Hitbox 2<br />
+D - Invulnerable Hitbox<br />
 
 ## Hitbox
 There are 2 hitbox for each weapon: Vulnerable and Invulnerable hitbox.<br />
