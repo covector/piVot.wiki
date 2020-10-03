@@ -1,5 +1,5 @@
 ## piVot Game Wiki
-- Weapons
+- [Weapons](https://github.com/covector/piVot/wiki/Weapons)
   - Default
   - Double
   - Gun
