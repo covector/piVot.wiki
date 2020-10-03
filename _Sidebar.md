@@ -8,4 +8,4 @@
 - Enemy
 - Coin
 - Mechanism
-  - AAM
+  - [AAM](https://github.com/covector/piVot/wiki/Ability-Activation-Method)
