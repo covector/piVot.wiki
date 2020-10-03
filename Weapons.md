@@ -28,7 +28,7 @@ Use: Toggles between the two pivot for the weapon to rotate about.
 ### Ability Activation
 Default hotkey: Z<br />
 Use: Activate ability of the weapon. Depending on the weapon, you either hold the hotkey or just press once.<br />
-Ability Activation Method: Tap (press the hotkey once) or Hold (hold the hotkey)
+Ability Activation Method: [Tap](https://github.com/covector/piVot/wiki/Ability-Activation-Method#:~:text=tap,gun) (press the hotkey once) or [Hold](https://github.com/covector/piVot/wiki/Ability-Activation-Method#:~:text=hold,rocket) (hold the hotkey)
 
 ## Skin
 Weapon Skins can be bought and selected in the shop.
