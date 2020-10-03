@@ -27,14 +27,15 @@ Default hotkey: X<br />
 Use: Toggles between the two pivot for the weapon to rotate about.
 ### Ability Activation
 Default hotkey: Z<br />
-Use: Activate ability of the weapon. Depending on the weapon, you either hold the hotkey or just press once.
+Use: Activate ability of the weapon. Depending on the weapon, you either hold the hotkey or just press once.<br />
+Ability Activation Method: Tap (press the hotkey once) or Hold (hold the hotkey)
 
 ## Skin
 Weapon Skins can be bought and selected in the shop.
 ### Skin List
 |Name|Preview|
 |:-:|:-:|
-|Default|<img src="https://github.com/covector/piVot/blob/master/Assets/Sprites/Default.png" width="70px" />|
-|Double|<img src="https://github.com/covector/piVot/blob/master/Assets/Sprites/Double.png" width="70px" />|
-|Gun|<img src="https://github.com/covector/piVot/blob/master/Assets/Sprites/Gun.png" width="70px" />|
-|Rocket|<img src="https://github.com/covector/piVot/blob/master/Assets/Sprites/Rocket.png" width="70px" />|
+|[Default](https://github.com/covector/piVot/wiki/Default-Skin)|<img src="https://github.com/covector/piVot/blob/master/Assets/Sprites/Default.png" width="70px" />|
+|[Double](https://github.com/covector/piVot/wiki/Double-Skin)|<img src="https://github.com/covector/piVot/blob/master/Assets/Sprites/Double.png" width="70px" />|
+|[Gun](https://github.com/covector/piVot/wiki/Gun-Skin)|<img src="https://github.com/covector/piVot/blob/master/Assets/Sprites/Gun.png" width="70px" />|
+|[Rocket](https://github.com/covector/piVot/wiki/Rocket-Skin)|<img src="https://github.com/covector/piVot/blob/master/Assets/Sprites/Rocket.png" width="70px" />|
