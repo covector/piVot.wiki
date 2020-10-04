@@ -2,7 +2,7 @@
 
 ## Stats
 Angular speed: 240 deg/sec<br />
-Price: 750 coins<br />
+Price: 250 coins<br />
 Ability Activation Method: Tap<br />
 Cooldown: 1 sec
 
