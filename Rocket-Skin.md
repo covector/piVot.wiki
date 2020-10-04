@@ -2,7 +2,7 @@
 
 ## Stats
 Angular speed: 240-480 deg/sec<br />
-Price: 750 coins<br />
+Price: 300 coins<br />
 Ability Activation Method: Hold<br />
 Fuel burn rate: 0.6 J/sec<br />
 Fuel gain rate: 0.1 J/sec<br />
